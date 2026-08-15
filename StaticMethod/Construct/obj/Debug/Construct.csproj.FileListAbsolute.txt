@@ -1,0 +1,9 @@
+C:\Temp\StaticMethod\Construct\bin\Debug\Construct.exe.config
+C:\Temp\StaticMethod\Construct\bin\Debug\Construct.exe
+C:\Temp\StaticMethod\Construct\bin\Debug\Construct.pdb
+C:\Temp\StaticMethod\Construct\obj\Debug\Construct.csproj.AssemblyReference.cache
+C:\Temp\StaticMethod\Construct\obj\Debug\Construct.Properties.Resources.resources
+C:\Temp\StaticMethod\Construct\obj\Debug\Construct.csproj.GenerateResource.cache
+C:\Temp\StaticMethod\Construct\obj\Debug\Construct.csproj.CoreCompileInputs.cache
+C:\Temp\StaticMethod\Construct\obj\Debug\Construct.exe
+C:\Temp\StaticMethod\Construct\obj\Debug\Construct.pdb

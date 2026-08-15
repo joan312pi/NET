@@ -1,0 +1,13 @@
+C:\Temp\StaticMethod\DesignPattern\bin\Debug\DesignPattern.exe.config
+C:\Temp\StaticMethod\DesignPattern\bin\Debug\DesignPattern.exe
+C:\Temp\StaticMethod\DesignPattern\bin\Debug\DesignPattern.pdb
+C:\Temp\StaticMethod\DesignPattern\obj\Debug\DesignPattern.csproj.AssemblyReference.cache
+C:\Temp\StaticMethod\DesignPattern\obj\Debug\DesignPattern.Form1.resources
+C:\Temp\StaticMethod\DesignPattern\obj\Debug\DesignPattern.Properties.Resources.resources
+C:\Temp\StaticMethod\DesignPattern\obj\Debug\DesignPattern.csproj.GenerateResource.cache
+C:\Temp\StaticMethod\DesignPattern\obj\Debug\DesignPattern.csproj.CoreCompileInputs.cache
+C:\Temp\StaticMethod\DesignPattern\obj\Debug\DesignPattern.exe
+C:\Temp\StaticMethod\DesignPattern\obj\Debug\DesignPattern.pdb
+C:\Temp\StaticMethod\DesignPattern\obj\Debug\DesignPa.1DA76DC1.Up2Date
+C:\Temp\StaticMethod\DesignPattern\bin\Debug\ClassLibrary3.dll
+C:\Temp\StaticMethod\DesignPattern\bin\Debug\ClassLibrary3.pdb

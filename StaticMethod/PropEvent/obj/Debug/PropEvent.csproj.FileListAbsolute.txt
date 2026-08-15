@@ -1,0 +1,10 @@
+C:\Temp\StaticMethod\PropEvent\bin\Debug\PropEvent.exe.config
+C:\Temp\StaticMethod\PropEvent\bin\Debug\PropEvent.exe
+C:\Temp\StaticMethod\PropEvent\bin\Debug\PropEvent.pdb
+C:\Temp\StaticMethod\PropEvent\obj\Debug\PropEvent.csproj.AssemblyReference.cache
+C:\Temp\StaticMethod\PropEvent\obj\Debug\PropEvent.Form1.resources
+C:\Temp\StaticMethod\PropEvent\obj\Debug\PropEvent.Properties.Resources.resources
+C:\Temp\StaticMethod\PropEvent\obj\Debug\PropEvent.csproj.GenerateResource.cache
+C:\Temp\StaticMethod\PropEvent\obj\Debug\PropEvent.csproj.CoreCompileInputs.cache
+C:\Temp\StaticMethod\PropEvent\obj\Debug\PropEvent.exe
+C:\Temp\StaticMethod\PropEvent\obj\Debug\PropEvent.pdb

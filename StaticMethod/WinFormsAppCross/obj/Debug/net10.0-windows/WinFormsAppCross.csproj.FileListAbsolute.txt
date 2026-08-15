@@ -1,0 +1,16 @@
+C:\Temp\StaticMethod\WinFormsAppCross\bin\Debug\net10.0-windows\WinFormsAppCross.exe
+C:\Temp\StaticMethod\WinFormsAppCross\bin\Debug\net10.0-windows\WinFormsAppCross.deps.json
+C:\Temp\StaticMethod\WinFormsAppCross\bin\Debug\net10.0-windows\WinFormsAppCross.runtimeconfig.json
+C:\Temp\StaticMethod\WinFormsAppCross\bin\Debug\net10.0-windows\WinFormsAppCross.dll
+C:\Temp\StaticMethod\WinFormsAppCross\bin\Debug\net10.0-windows\WinFormsAppCross.pdb
+C:\Temp\StaticMethod\WinFormsAppCross\obj\Debug\net10.0-windows\WinFormsAppCross.Form1.resources
+C:\Temp\StaticMethod\WinFormsAppCross\obj\Debug\net10.0-windows\WinFormsAppCross.csproj.GenerateResource.cache
+C:\Temp\StaticMethod\WinFormsAppCross\obj\Debug\net10.0-windows\WinFormsAppCross.GeneratedMSBuildEditorConfig.editorconfig
+C:\Temp\StaticMethod\WinFormsAppCross\obj\Debug\net10.0-windows\WinFormsAppCross.AssemblyInfoInputs.cache
+C:\Temp\StaticMethod\WinFormsAppCross\obj\Debug\net10.0-windows\WinFormsAppCross.AssemblyInfo.cs
+C:\Temp\StaticMethod\WinFormsAppCross\obj\Debug\net10.0-windows\WinFormsAppCross.csproj.CoreCompileInputs.cache
+C:\Temp\StaticMethod\WinFormsAppCross\obj\Debug\net10.0-windows\WinFormsAppCross.dll
+C:\Temp\StaticMethod\WinFormsAppCross\obj\Debug\net10.0-windows\refint\WinFormsAppCross.dll
+C:\Temp\StaticMethod\WinFormsAppCross\obj\Debug\net10.0-windows\WinFormsAppCross.pdb
+C:\Temp\StaticMethod\WinFormsAppCross\obj\Debug\net10.0-windows\WinFormsAppCross.genruntimeconfig.cache
+C:\Temp\StaticMethod\WinFormsAppCross\obj\Debug\net10.0-windows\ref\WinFormsAppCross.dll

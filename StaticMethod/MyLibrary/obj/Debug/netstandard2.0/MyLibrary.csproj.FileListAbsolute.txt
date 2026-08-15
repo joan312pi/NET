@@ -1,0 +1,5 @@
+C:\Temp\StaticMethod\MyLibrary\obj\Debug\netstandard2.0\MyLibrary.csproj.AssemblyReference.cache
+C:\Temp\StaticMethod\MyLibrary\obj\Debug\netstandard2.0\MyLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Temp\StaticMethod\MyLibrary\obj\Debug\netstandard2.0\MyLibrary.AssemblyInfoInputs.cache
+C:\Temp\StaticMethod\MyLibrary\obj\Debug\netstandard2.0\MyLibrary.AssemblyInfo.cs
+C:\Temp\StaticMethod\MyLibrary\obj\Debug\netstandard2.0\MyLibrary.csproj.CoreCompileInputs.cache

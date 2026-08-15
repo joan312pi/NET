@@ -1,0 +1,9 @@
+C:\Temp\StaticMethod\ClassLibrary3\bin\Debug\netstandard2.1\ClassLibrary3.deps.json
+C:\Temp\StaticMethod\ClassLibrary3\bin\Debug\netstandard2.1\ClassLibrary3.dll
+C:\Temp\StaticMethod\ClassLibrary3\bin\Debug\netstandard2.1\ClassLibrary3.pdb
+C:\Temp\StaticMethod\ClassLibrary3\obj\Debug\netstandard2.1\ClassLibrary3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Temp\StaticMethod\ClassLibrary3\obj\Debug\netstandard2.1\ClassLibrary3.AssemblyInfoInputs.cache
+C:\Temp\StaticMethod\ClassLibrary3\obj\Debug\netstandard2.1\ClassLibrary3.AssemblyInfo.cs
+C:\Temp\StaticMethod\ClassLibrary3\obj\Debug\netstandard2.1\ClassLibrary3.csproj.CoreCompileInputs.cache
+C:\Temp\StaticMethod\ClassLibrary3\obj\Debug\netstandard2.1\ClassLibrary3.dll
+C:\Temp\StaticMethod\ClassLibrary3\obj\Debug\netstandard2.1\ClassLibrary3.pdb

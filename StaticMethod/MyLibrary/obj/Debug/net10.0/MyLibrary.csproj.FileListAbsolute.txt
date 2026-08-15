@@ -1,0 +1,11 @@
+C:\Temp\StaticMethod\MyLibrary\bin\Debug\net10.0\MyLibrary.deps.json
+C:\Temp\StaticMethod\MyLibrary\bin\Debug\net10.0\MyLibrary.dll
+C:\Temp\StaticMethod\MyLibrary\bin\Debug\net10.0\MyLibrary.pdb
+C:\Temp\StaticMethod\MyLibrary\obj\Debug\net10.0\MyLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Temp\StaticMethod\MyLibrary\obj\Debug\net10.0\MyLibrary.AssemblyInfoInputs.cache
+C:\Temp\StaticMethod\MyLibrary\obj\Debug\net10.0\MyLibrary.AssemblyInfo.cs
+C:\Temp\StaticMethod\MyLibrary\obj\Debug\net10.0\MyLibrary.csproj.CoreCompileInputs.cache
+C:\Temp\StaticMethod\MyLibrary\obj\Debug\net10.0\MyLibrary.dll
+C:\Temp\StaticMethod\MyLibrary\obj\Debug\net10.0\refint\MyLibrary.dll
+C:\Temp\StaticMethod\MyLibrary\obj\Debug\net10.0\MyLibrary.pdb
+C:\Temp\StaticMethod\MyLibrary\obj\Debug\net10.0\ref\MyLibrary.dll

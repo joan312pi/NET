@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="ClassLibrary3/ClassLibrary3.csproj" Id="bddfe8e9-4b9b-4675-b364-15bce26604bb" />
+  <Project Path="Construct/Construct.csproj" Id="b7c95d3d-bad3-4dce-8677-26d18f3c7da8" />
+  <Project Path="DesignPattern/DesignPattern.csproj" Id="ef132ae6-e6f5-4581-bae2-b7e425e746a0" />
+  <Project Path="Embed/Embed.csproj" Id="ac39cfa2-5ae1-48c4-927e-f37929fe9a5d" />
+  <Project Path="Inherit/Inherit.csproj" Id="2b4ee120-f389-4f0f-a073-d38d50b809cc" />
+  <Project Path="PropEvent/PropEvent.csproj" Id="bbac6059-4ae7-4fc4-b6a0-d77cd2d9335f" />
+  <Project Path="StaticMethod/StaticMethod.csproj" Id="b60aca84-f9b3-44dd-9f86-236196042e3b" />
+  <Project Path="WinFormsAppCross/WinFormsAppCross.csproj" Id="b37dde03-482e-4a3d-b067-b4eecf5d51c9" />
+</Solution>

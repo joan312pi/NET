@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Temp\\StaticMethod\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAC6059-4AE7-4FC4-B6A0-D77CD2D9335F}|PropEvent\\PropEvent.csproj|c:\\temp\\staticmethod\\propevent\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBAC6059-4AE7-4FC4-B6A0-D77CD2D9335F}|PropEvent\\PropEvent.csproj|solutionrelative:propevent\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAC6059-4AE7-4FC4-B6A0-D77CD2D9335F}|PropEvent\\PropEvent.csproj|c:\\temp\\staticmethod\\propevent\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBAC6059-4AE7-4FC4-B6A0-D77CD2D9335F}|PropEvent\\PropEvent.csproj|solutionrelative:propevent\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4EE120-F389-4F0F-A073-D38D50B809CC}|Inherit\\Inherit.csproj|c:\\temp\\staticmethod\\inherit\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4EE120-F389-4F0F-A073-D38D50B809CC}|Inherit\\Inherit.csproj|solutionrelative:inherit\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAC6059-4AE7-4FC4-B6A0-D77CD2D9335F}|PropEvent\\PropEvent.csproj|c:\\temp\\staticmethod\\propevent\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BBAC6059-4AE7-4FC4-B6A0-D77CD2D9335F}|PropEvent\\PropEvent.csproj|solutionrelative:propevent\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 189,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bus.cs",
+              "DocumentMoniker": "C:\\Temp\\StaticMethod\\Inherit\\Bus.cs",
+              "RelativeDocumentMoniker": "Inherit\\Bus.cs",
+              "ToolTip": "C:\\Temp\\StaticMethod\\Inherit\\Bus.cs",
+              "RelativeToolTip": "Inherit\\Bus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T07:57:41.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Temp\\StaticMethod\\PropEvent\\Book.cs",
+              "RelativeDocumentMoniker": "PropEvent\\Book.cs",
+              "ToolTip": "C:\\Temp\\StaticMethod\\PropEvent\\Book.cs",
+              "RelativeToolTip": "PropEvent\\Book.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwCcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T07:01:18.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Temp\\StaticMethod\\PropEvent\\Form1.cs",
+              "RelativeDocumentMoniker": "PropEvent\\Form1.cs",
+              "ToolTip": "C:\\Temp\\StaticMethod\\PropEvent\\Form1.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "PropEvent\\Form1.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T07:00:50.971Z",
+              "EditorCaption": " [\u8A2D\u8A08]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 203,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Temp\\StaticMethod\\PropEvent\\Form1.cs",
+              "RelativeDocumentMoniker": "PropEvent\\Form1.cs",
+              "ToolTip": "C:\\Temp\\StaticMethod\\PropEvent\\Form1.cs",
+              "RelativeToolTip": "PropEvent\\Form1.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAUwCUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T07:05:00.694Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

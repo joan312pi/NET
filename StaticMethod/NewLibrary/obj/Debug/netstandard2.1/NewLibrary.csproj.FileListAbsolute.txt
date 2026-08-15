@@ -1,0 +1,9 @@
+C:\Temp\StaticMethod\NewLibrary\bin\Debug\netstandard2.1\NewLibrary.deps.json
+C:\Temp\StaticMethod\NewLibrary\bin\Debug\netstandard2.1\NewLibrary.dll
+C:\Temp\StaticMethod\NewLibrary\bin\Debug\netstandard2.1\NewLibrary.pdb
+C:\Temp\StaticMethod\NewLibrary\obj\Debug\netstandard2.1\NewLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Temp\StaticMethod\NewLibrary\obj\Debug\netstandard2.1\NewLibrary.AssemblyInfoInputs.cache
+C:\Temp\StaticMethod\NewLibrary\obj\Debug\netstandard2.1\NewLibrary.AssemblyInfo.cs
+C:\Temp\StaticMethod\NewLibrary\obj\Debug\netstandard2.1\NewLibrary.csproj.CoreCompileInputs.cache
+C:\Temp\StaticMethod\NewLibrary\obj\Debug\netstandard2.1\NewLibrary.dll
+C:\Temp\StaticMethod\NewLibrary\obj\Debug\netstandard2.1\NewLibrary.pdb
